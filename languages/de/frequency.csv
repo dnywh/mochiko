@@ -389,3 +389,6 @@ rank,variant,word,sentence,tags
 130,1,macht,Was {{macht}} dein Bruder?,frequency;generated;german
 130,2,macht,Das {{macht}} mir Spaß.,frequency;generated;german
 130,3,macht,Sie {{macht}} das Fenster auf.,frequency;generated;german
+131,1,anderen,Frag einen {{anderen}} Arzt.,frequency;generated;german
+131,2,anderen,Die {{anderen}} warten draußen.,frequency;generated;german
+131,3,anderen,Ich wohne auf der {{anderen}} Straßenseite.,frequency;generated;german
