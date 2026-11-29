@@ -392,3 +392,6 @@ rank,variant,word,sentence,tags
 131,1,anderen,Frag einen {{anderen}} Arzt.,frequency;generated;german
 131,2,anderen,Die {{anderen}} warten draußen.,frequency;generated;german
 131,3,anderen,Ich wohne auf der {{anderen}} Straßenseite.,frequency;generated;german
+132,1,ihm,Ich helfe {{ihm}}.,frequency;generated;german
+132,2,ihm,Kommst du mit {{ihm}}?,frequency;generated;german
+132,3,ihm,Das gehört {{ihm}}.,frequency;generated;german
