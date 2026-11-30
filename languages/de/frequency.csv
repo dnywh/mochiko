@@ -395,3 +395,6 @@ rank,variant,word,sentence,tags
 132,1,ihm,Ich helfe {{ihm}}.,frequency;generated;german
 132,2,ihm,Kommst du mit {{ihm}}?,frequency;generated;german
 132,3,ihm,Das gehört {{ihm}}.,frequency;generated;german
+133,1,jahr,Dieses {{Jahr}} lerne ich Deutsch.,frequency;generated;german
+133,2,jahr,Wir fahren einmal im {{Jahr}} ans Meer.,frequency;generated;german
+133,3,jahr,Das Baby ist ein {{Jahr}} alt.,frequency;generated;german
