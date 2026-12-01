@@ -398,3 +398,6 @@ rank,variant,word,sentence,tags
 133,1,jahr,Dieses {{Jahr}} lerne ich Deutsch.,frequency;generated;german
 133,2,jahr,Wir fahren einmal im {{Jahr}} ans Meer.,frequency;generated;german
 133,3,jahr,Das Baby ist ein {{Jahr}} alt.,frequency;generated;german
+134,1,ob,"Ich weiß nicht, {{ob}} sie kommt.",frequency;generated;german
+134,2,ob,"Frag, {{ob}} noch Brot da ist.",frequency;generated;german
+134,3,ob,"Es ist egal, {{ob}} es regnet.",frequency;generated;german
