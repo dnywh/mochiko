@@ -157,6 +157,7 @@ rank,variant,word,sentence,tags
 52,3,nos,Mi madre {{nos}} preparó sopa.,frequency;generated;spanish
 53,1,porque,No voy {{porque}} llueve.,frequency;generated;rank-041-060
 53,2,porque,Sonrío {{porque}} estoy contento.,frequency;generated;spanish
+53,3,porque,¿Es {{porque}} tienes miedo?,frequency;generated;spanish
 54,1,qué,No sé {{qué}} quieres.,frequency;generated;rank-041-060
 55,1,así,No hables {{así}} aquí.,frequency;generated;rank-041-060
 56,1,años,Mi abuelo tiene ochenta {{años}}.,frequency;generated;rank-041-060
