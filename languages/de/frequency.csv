@@ -407,3 +407,6 @@ rank,variant,word,sentence,tags
 136,1,jahren,Ich wohne seit drei {{Jahren}} hier.,frequency;generated;german
 136,2,jahren,Vor zehn {{Jahren}} war das ein Kino.,frequency;generated;german
 136,3,jahren,In zwei {{Jahren}} bin ich fertig.,frequency;generated;german
+137,1,seiner,Er hilft {{seiner}} Mutter.,frequency;generated;german
+137,2,seiner,Das Fahrrad gehört {{seiner}} Schwester.,frequency;generated;german
+137,3,seiner,Ich wohne in {{seiner}} Straße.,frequency;generated;german
