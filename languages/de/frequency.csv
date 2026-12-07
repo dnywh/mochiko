@@ -410,3 +410,6 @@ rank,variant,word,sentence,tags
 137,1,seiner,Er hilft {{seiner}} Mutter.,frequency;generated;german
 137,2,seiner,Das Fahrrad gehört {{seiner}} Schwester.,frequency;generated;german
 137,3,seiner,Ich wohne in {{seiner}} Straße.,frequency;generated;german
+138,1,viele,Wie {{viele}} Äpfel brauchst du?,frequency;generated;german
+138,2,viele,Ich habe {{viele}} Freunde hier.,frequency;generated;german
+138,3,viele,{{Viele}} kommen mit dem Bus.,frequency;generated;german

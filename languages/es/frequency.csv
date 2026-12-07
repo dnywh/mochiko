@@ -162,6 +162,7 @@ rank,variant,word,sentence,tags
 54,2,qué,¿A {{qué}} hora sales?,frequency;generated;spanish
 54,3,qué,¡{{Qué}} bonito jardín!,frequency;generated;spanish
 55,1,así,No hables {{así}} aquí.,frequency;generated;rank-041-060
+55,2,así,Dobla la hoja {{así}}.,frequency;generated;spanish
 56,1,años,Mi abuelo tiene ochenta {{años}}.,frequency;generated;rank-041-060
 57,1,dos,"Quiero {{dos}} tacos, por favor.",frequency;generated;rank-041-060
 58,1,bien,Hoy me siento {{bien}}.,frequency;generated;rank-041-060
