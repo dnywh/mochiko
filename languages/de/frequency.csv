@@ -416,3 +416,6 @@ rank,variant,word,sentence,tags
 139,1,zwischen,Setz dich {{zwischen}} uns.,frequency;generated;german
 139,2,zwischen,Der Laden liegt {{zwischen}} Bank und Schule.,frequency;generated;german
 139,3,zwischen,Ich komme {{zwischen}} acht und neun.,frequency;generated;german
+140,1,jahre,Zwei {{Jahre}} sind schnell vergangen.,frequency;generated;german
+140,2,jahre,Meine Tochter ist fünf {{Jahre}} alt.,frequency;generated;german
+140,3,jahre,Die letzten zwei {{Jahre}} waren schön.,frequency;generated;german

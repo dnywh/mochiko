@@ -165,6 +165,7 @@ rank,variant,word,sentence,tags
 55,2,así,Dobla la hoja {{así}}.,frequency;generated;spanish
 55,3,así,Llegué temprano; {{así}} pude sentarme.,frequency;generated;spanish
 56,1,años,Mi abuelo tiene ochenta {{años}}.,frequency;generated;rank-041-060
+56,2,años,Hace dos {{años}} que vivo aquí.,frequency;generated;spanish
 57,1,dos,"Quiero {{dos}} tacos, por favor.",frequency;generated;rank-041-060
 58,1,bien,Hoy me siento {{bien}}.,frequency;generated;rank-041-060
 59,1,entre,El gato duerme {{entre}} las sillas.,frequency;generated;rank-041-060
