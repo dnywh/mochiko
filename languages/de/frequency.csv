@@ -422,3 +422,6 @@ rank,variant,word,sentence,tags
 141,1,wäre,Das {{wäre}} toll.,frequency;generated;german
 141,2,wäre,Ohne dich {{wäre}} ich allein.,frequency;generated;german
 141,3,wäre,"Wenn ich reich {{wäre}}, würde ich reisen.",frequency;generated;german
+142,1,diesem,Mit {{diesem}} Bus kommst du zum Bahnhof.,frequency;generated;german
+142,2,diesem,In {{diesem}} Jahr regnet es viel.,frequency;generated;german
+142,3,diesem,Ich helfe {{diesem}} Mann.,frequency;generated;german

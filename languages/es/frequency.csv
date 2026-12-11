@@ -168,6 +168,7 @@ rank,variant,word,sentence,tags
 56,2,años,Hace dos {{años}} que vivo aquí.,frequency;generated;spanish
 56,3,años,Este edificio tiene cien {{años}}.,frequency;generated;spanish
 57,1,dos,"Quiero {{dos}} tacos, por favor.",frequency;generated;rank-041-060
+57,2,dos,Mis {{dos}} hermanas viven cerca.,frequency;generated;spanish
 58,1,bien,Hoy me siento {{bien}}.,frequency;generated;rank-041-060
 59,1,entre,El gato duerme {{entre}} las sillas.,frequency;generated;rank-041-060
 60,1,puede,Mi hermana {{puede}} venir hoy.,frequency;generated;rank-041-060
