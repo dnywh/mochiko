@@ -425,3 +425,6 @@ rank,variant,word,sentence,tags
 142,1,diesem,Mit {{diesem}} Bus kommst du zum Bahnhof.,frequency;generated;german
 142,2,diesem,In {{diesem}} Jahr regnet es viel.,frequency;generated;german
 142,3,diesem,Ich helfe {{diesem}} Mann.,frequency;generated;german
+143,1,dieses,Ich lese {{dieses}} Buch.,frequency;generated;german
+143,2,dieses,{{Dieses}} Mal komme ich mit.,frequency;generated;german
+143,3,dieses,Die Farbe {{dieses}} Autos gefällt mir.,frequency;generated;german
