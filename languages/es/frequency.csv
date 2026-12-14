@@ -171,6 +171,7 @@ rank,variant,word,sentence,tags
 57,2,dos,Mis {{dos}} hermanas viven cerca.,frequency;generated;spanish
 57,3,dos,La tienda cierra a las {{dos}}.,frequency;generated;spanish
 58,1,bien,Hoy me siento {{bien}}.,frequency;generated;rank-041-060
+58,2,bien,Lo explicaste muy {{bien}}.,frequency;generated;spanish
 59,1,entre,El gato duerme {{entre}} las sillas.,frequency;generated;rank-041-060
 60,1,puede,Mi hermana {{puede}} venir hoy.,frequency;generated;rank-041-060
 61,1,desde,Trabajo aquí {{desde}} mayo.,frequency;generated;rank-061-080

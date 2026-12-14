@@ -428,3 +428,6 @@ rank,variant,word,sentence,tags
 143,1,dieses,Ich lese {{dieses}} Buch.,frequency;generated;german
 143,2,dieses,{{Dieses}} Mal komme ich mit.,frequency;generated;german
 143,3,dieses,Die Farbe {{dieses}} Autos gefällt mir.,frequency;generated;german
+144,1,wurden,Die Kinder {{wurden}} müde.,frequency;generated;german
+144,2,wurden,Alle Fenster {{wurden}} geputzt.,frequency;generated;german
+144,3,wurden,Wann {{wurden}} die Häuser gebaut?,frequency;generated;german
