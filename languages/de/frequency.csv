@@ -431,3 +431,6 @@ rank,variant,word,sentence,tags
 144,1,wurden,Die Kinder {{wurden}} müde.,frequency;generated;german
 144,2,wurden,Alle Fenster {{wurden}} geputzt.,frequency;generated;german
 144,3,wurden,Wann {{wurden}} die Häuser gebaut?,frequency;generated;german
+145,1,dabei,Bist du morgen {{dabei}}?,frequency;generated;german
+145,2,dabei,Ich habe kein Geld {{dabei}}.,frequency;generated;german
+145,3,dabei,"Pass auf, dass du dich {{dabei}} nicht verletzt.",frequency;generated;german
