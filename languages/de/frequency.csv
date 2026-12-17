@@ -434,3 +434,6 @@ rank,variant,word,sentence,tags
 145,1,dabei,Bist du morgen {{dabei}}?,frequency;generated;german
 145,2,dabei,Ich habe kein Geld {{dabei}}.,frequency;generated;german
 145,3,dabei,"Pass auf, dass du dich {{dabei}} nicht verletzt.",frequency;generated;german
+146,1,dort,Meine Eltern wohnen {{dort}}.,frequency;generated;german
+146,2,dort,Stell die Tasche {{dort}} hin.,frequency;generated;german
+146,3,dort,Von {{dort}} sieht man die Berge.,frequency;generated;german
